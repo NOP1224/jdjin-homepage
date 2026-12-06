@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="370" viewBox="0 0 680 370" role="img" aria-labelledby="title desc">
+<title id="title">PHGTrack method schematic</title><desc id="desc">Conceptual point-based hybrid graph illustration for unaligned RGB-T tracking. This is not the original paper figure.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#627f9d"/></marker></defs>
+<rect width="680" height="370" fill="#f7fafc"/>
+<text x="28" y="44" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#23466b">PHGTrack</text>
+<text x="28" y="67" font-family="Arial,sans-serif" font-size="12" fill="#667e93">Point-based hybrid graph learning for unaligned RGB-T tracking</text>
+<rect x="28" y="103" width="130" height="92" rx="9" fill="#e9f3fa" stroke="#a3c5db"/>
+<text x="93" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#266b97">RGB</text>
+<circle cx="66" cy="164" r="5" fill="#4386b4"/><circle cx="95" cy="156" r="5" fill="#4386b4"/><circle cx="120" cy="168" r="5" fill="#4386b4"/>
+<rect x="28" y="211" width="130" height="92" rx="9" fill="#fff1e5" stroke="#dfbd9d"/>
+<text x="93" y="246" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#a66c3b">TIR</text>
+<circle cx="62" cy="278" r="5" fill="#b88050"/><circle cx="97" cy="267" r="5" fill="#b88050"/><circle cx="128" cy="280" r="5" fill="#b88050"/>
+<path d="M158 149H199M158 257H199" stroke="#627f9d" stroke-width="2.5" marker-end="url(#a)" fill="none"/>
+<rect x="200" y="126" width="183" height="151" rx="11" fill="#fff" stroke="#8eaac0" stroke-width="2"/>
+<line x1="247" y1="165" x2="320" y2="187" stroke="#79a5c2" stroke-width="2"/><line x1="247" y1="228" x2="320" y2="187" stroke="#79a5c2" stroke-width="2"/><line x1="270" y1="235" x2="338" y2="224" stroke="#bd986d" stroke-width="2"/><line x1="247" y1="165" x2="338" y2="224" stroke="#9ca9ad" stroke-width="2"/>
+<circle cx="247" cy="165" r="8" fill="#4b91bb"/><circle cx="247" cy="228" r="8" fill="#c18d5b"/><circle cx="320" cy="187" r="8" fill="#4b91bb"/><circle cx="338" cy="224" r="8" fill="#c18d5b"/><circle cx="270" cy="235" r="7" fill="#c18d5b"/>
+<text x="291" y="259" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#496780">Hybrid point graph</text>
+<path d="M384 201H424" stroke="#627f9d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="425" y="145" width="121" height="110" rx="10" fill="#f0f0f9" stroke="#b6b4d7"/>
+<text x="485" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#66669b">Post-stage</text>
+<text x="485" y="210" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#66669b">alignment</text>
+<path d="M546 201H563" stroke="#627f9d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="565" y="165" width="93" height="72" rx="9" fill="#eaf4ee" stroke="#a5cdb8"/>
+<text x="611" y="208" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#367b58">Tracking</text>
+<text x="28" y="340" font-family="Arial,sans-serif" font-size="11" fill="#7d8d9e">Conceptual illustration based on the project description</text>
+</svg>
