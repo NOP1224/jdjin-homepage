@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="370" viewBox="0 0 680 370" role="img" aria-labelledby="title desc">
+<title id="title">SRENet method schematic</title><desc id="desc">Simplified illustration of spatial, semantic, and attribute structural relations for open-vocabulary pedestrian attribute recognition. This is not the original paper figure.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6385a5"/></marker></defs>
+<rect width="680" height="370" fill="#f7fafc"/>
+<text x="28" y="45" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#23466b">SRENet</text>
+<text x="28" y="67" font-family="Arial,sans-serif" font-size="12" fill="#667e93">Structural relation enhancement for open-vocabulary PAR</text>
+<rect x="27" y="112" width="112" height="156" rx="9" fill="#e8f1f7" stroke="#a9c2d7"/>
+<circle cx="83" cy="148" r="18" fill="#80a7c2"/><path d="M48 222Q52 174 83 174T118 222Z" fill="#80a7c2"/>
+<text x="83" y="248" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#315f7e">Pedestrian</text>
+<path d="M140 190H168" stroke="#6385a5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="170" y="95" width="158" height="74" rx="9" fill="#fff" stroke="#7badca" stroke-width="2"/>
+<text x="249" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#266c9d">Spatial relation</text>
+<text x="249" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#657b8f">local patches</text>
+<rect x="170" y="190" width="158" height="74" rx="9" fill="#fff" stroke="#7badca" stroke-width="2"/>
+<text x="249" y="223" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#266c9d">Semantic relation</text>
+<text x="249" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#657b8f">multi-level context</text>
+<path d="M328 133H358M328 227H358" stroke="#6385a5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="142" width="158" height="74" rx="9" fill="#fff" stroke="#9d8ec4" stroke-width="2"/>
+<text x="439" y="173" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6a548f">Attribute relation</text>
+<text x="439" y="194" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#716c83">group knowledge</text>
+<path d="M518 179H542" stroke="#6385a5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="544" y="127" width="114" height="104" rx="9" fill="#eaf4ee" stroke="#a8cbb6"/>
+<text x="601" y="169" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#357b58">Novel</text>
+<text x="601" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#357b58">attributes</text>
+<text x="28" y="340" font-family="Arial,sans-serif" font-size="11" fill="#7d8d9e">Simplified schematic based on the published method description</text>
+</svg>
